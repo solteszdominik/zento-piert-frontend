@@ -79,4 +79,9 @@ export const categories: Category[] = [
     name: "WC-tisztítás",
     description: "WC-tisztító és higiéniai termékek.",
   },
+  {
+    id: "christmas-26",
+    name: "Karácsony '26",
+    description: "Karácsonyi termékek.",
+  },
 ];

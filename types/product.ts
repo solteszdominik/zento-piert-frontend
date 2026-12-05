@@ -12,7 +12,8 @@ export type ProductCategory =
   | "toilet-cleaners"
   | "other"
   | "wrapper"
-  | "horeca";
+  | "horeca"
+  | "christmas-26";
 
 export interface Product {
   id: string;
